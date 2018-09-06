@@ -20,7 +20,7 @@
 |-------------|------------|------------|
 | id         | int     | null: false; uniqueness: true; presence: true      |
 | title         | string | null: false     |
-| guest_id         | int     | null: false      |
+| author_id         | int     | null: false      |
 | house_id         | int | null: false     |
 | body | string | null: false; presence: true |
 | about | text | null: false |
