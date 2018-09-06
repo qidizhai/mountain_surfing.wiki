@@ -1,0 +1,69 @@
+{
+  entities: {
+    Houses: {
+      1: {
+        id: 1,
+        title: "Wondering mountain view, deep mountain"
+        guest_id: 1,
+        host_id: 2,
+        description: "Enjoy the beautiful view of Yosemite!",
+        rating: "five star"
+        check_in: 09/20/2018,
+        check_out: 09/22/2018,
+        lat: 38.5,
+        long: 50.0,
+        country: "US",
+        status: "Pending",
+        image_url: "https://www.image.come/12"
+      },
+      2: {
+      },
+    },
+    Reviews: {
+      1: {
+        id: 1,
+        title: "Amazing living",
+        guest_id: 11,
+        house_id: 12,
+        body: "This is an amazing place to live, definitely will come to visit again!"
+      },
+      2: {
+        id: 2,
+        body: "Very enthusiastic hoster ",
+        authorId: 25,
+        houseId: 14,
+        body: "Very friendly hosters"
+      },
+    },
+    users: {
+      1: {
+        id: 1,
+        username: "qidizhai",
+        age: 24,
+        gender: Male
+        about: "Looking for friends to explore the mountain with! Super chill guy!"
+        firstname: Blake
+        lastname: Zhai
+        imgUrl: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
+      },
+      2: {
+        id: 2,
+        username: "brian",
+        age: 30,
+        gender: M,
+        about: "Liking singing"
+        firstname: Brian
+        lastname: Scott
+        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      }
+    }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    Form: ["body cannot be blank"],
+  },
+  session: { currentUserId: 1 }
+}
