@@ -10,6 +10,7 @@
         rating: "five star"
         check_in: 09/20/2018,
         check_out: 09/22/2018,
+        review_id: [2,3,6],
         lat: 38.5,
         long: 50.0,
         country: "US",
@@ -23,7 +24,7 @@
       1: {
         id: 1,
         title: "Amazing living",
-        guest_id: 11,
+        author_id: 11,
         house_id: 12,
         body: "This is an amazing place to live, definitely will come to visit again!"
       },
