@@ -3,8 +3,8 @@
     Houses: {
       1: {
         id: 1,
-        title: "Wondering mountain view, deep mountain"
-        guest_id: 1,
+        title: "Perfect house for family or friends traveling"
+        booking_id: 3,
         host_id: 2,
         description: "Enjoy the beautiful view of Yosemite!",
         rating: "five star"
@@ -40,6 +40,7 @@
       1: {
         id: 1,
         username: "qidizhai",
+        booking_id: 3
         age: 24,
         gender: Male
         about: "Looking for friends to explore the mountain with! Super chill guy!"
