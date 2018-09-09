@@ -16,6 +16,6 @@ Mountain_surfing, a couchsurfing clone, is a housing booking application that al
 ## 6. Reviews (2 days)
   * Users can write a review 
   * Users can edit a review
-## 7. Production ReadME (half days)
+## 7. Production README (half days)
 ### Bonus: Messaging
 ### Bonus: User/host profiles
